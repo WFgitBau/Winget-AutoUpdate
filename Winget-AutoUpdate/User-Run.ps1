@@ -10,7 +10,7 @@ Open the Log file from Winget-AutoUpdate installation location
 
 .PARAMETER Help
 Open the Web Help page
-https://github.com/user1722/Winget-AutoUpdate
+https://github.com/WFgitBau/Winget-AutoUpdate
 
 .EXAMPLE
 .\user-run.ps1 -Logs
@@ -57,7 +57,7 @@ if ($Logs) {
 	}
 }
 elseif ($Help) {
-	Start-Process "https://github.com/user1722/Winget-AutoUpdate"
+	Start-Process "https://github.com/WFgitBau/Winget-AutoUpdate"
 }
 else {
 	try {
