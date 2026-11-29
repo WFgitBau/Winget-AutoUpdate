@@ -1,13 +1,13 @@
 #Function to update WAU
 
 #Sturcz Anpassung
-#Links mit Romanitho austauschen gegen user1722
+#Links mit Romanitho austauschen gegen WFgitBau
 #Added Funktion Install mit Zip
 
-#//github.com/user1722/
+#//github.com/WFgitBau/
 function Update-WAU {
 
-    $OnClickAction = "https://github.com/user1722/$($GitHub_Repo)/releases"
+    $OnClickAction = "https://github.com/WFgitBau/$($GitHub_Repo)/releases"
     $Button1Text = $NotifLocale.local.outputs.output[10].message
 
     #Send available update notification
@@ -26,7 +26,7 @@ function Update-WAU {
 
         #Download the msi
         $MsiFile = Join-Path $MsiFolder "WAU.msi"
-        Invoke-RestMethod -Uri "https://github.com/user1722/Winget-AutoUpdate/releases/download/v$($WAUAvailableVersion)/WAU.msi" -OutFile $MsiFile
+        Invoke-RestMethod -Uri "https://github.com/WFgitBau/Winget-AutoUpdate/releases/download/v$($WAUAvailableVersion)/WAU.msi" -OutFile $MsiFile
 
         #Update WAU
         Write-ToLog "Updating WAU..." "Yellow"
@@ -58,7 +58,7 @@ function Update-WAU {
 
             #Download the zip
             Write-ToLog "Downloading the GitHub Repository Zip version $WAUAvailableVersion" "Cyan"
-            Invoke-RestMethod -Uri "https://github.com/user1722/$($GitHub_Repo)/releases/download/v$($WAUAvailableVersion)/WAU.zip" -OutFile $ZipFile
+            Invoke-RestMethod -Uri "https://github.com/WFgitBau/$($GitHub_Repo)/releases/download/v$($WAUAvailableVersion)/WAU.zip" -OutFile $ZipFile
 
             #Extract Zip File
             Write-ToLog "Unzipping the WAU Update package" "Cyan"
