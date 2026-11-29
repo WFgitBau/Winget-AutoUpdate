@@ -6,7 +6,7 @@ Can be used standalone.
 
 .DESCRIPTION
 Allow to run Winget in System Context to install your apps.
-https://github.com/user1722/Winget-Install
+https://github.com/WFgitBau/Winget-Install
 
 .PARAMETER AppIDs
 Forward Winget App ID to install. For multiple apps, separate with ",". Case sensitive.
@@ -21,7 +21,7 @@ To allow upgrade app if present. Works with AppIDs
 Used to specify logpath. Default is same folder as Winget-Autoupdate project
 
 .PARAMETER WAUWhiteList
-Adds the app to the Winget-AutoUpdate White List. More info: https://github.com/user1722/Winget-AutoUpdate
+Adds the app to the Winget-AutoUpdate White List. More info: https://github.com/WFgitBau/Winget-AutoUpdate
 If '-Uninstall' is used, it removes the app from WAU White List.
 
 .EXAMPLE
