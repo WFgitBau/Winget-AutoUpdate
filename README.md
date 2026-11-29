@@ -11,7 +11,6 @@ This project uses the Winget tool to daily update apps (with system context) and
 ![image](https://user-images.githubusercontent.com/96626929/150645599-9460def4-0818-4fe9-819c-dd7081ff8447.png)
 
 ## Installation
-Just download latest release [WAU.msi](https://github.com/Romanitho/Winget-AutoUpdate/releases/latest):
 
 ![image](https://github.com/user-attachments/assets/e6b090ff-9c40-46e1-a04b-9b7437f3e2e7)
 ![image](https://github.com/user-attachments/assets/2e4af91b-e319-401b-99cd-3c199e21016b)
