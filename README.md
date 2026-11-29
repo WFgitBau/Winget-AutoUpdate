@@ -2,13 +2,11 @@
 
 ![image](https://github.com/Romanitho/Winget-AutoUpdate/assets/96626929/0e738c7a-cbe4-4010-94f6-1e9165bc0d49)
 
-[![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/Romanitho/Winget-AutoUpdate?label=Latest%20Stable%20Release&style=for-the-badge)]
 
 </h1>
 
 This project uses the Winget tool to daily update apps (with system context) and notify users when updates are available and installed.
 
-![image](https://user-images.githubusercontent.com/96626929/150645599-9460def4-0818-4fe9-819c-dd7081ff8447.png)
 
 ## Installation
 
@@ -217,19 +215,10 @@ Another finess is the **AppID** followed by the `-override` suffix as a **text f
 > Example:<br>
 **Canneverbe.CDBurnerXP-override.txt** with the content `ADDLOCAL=All REMOVE=Desktop_Shortcut /qn`
 
-This will use the **content** of the text file as a native **winget --override** parameter when upgrading (as proposed by [JonNesovic](https://github.com/JonNesovic) in [Mod for --override argument #244](https://github.com/Romanitho/Winget-AutoUpdate/discussions/244#discussion-4637666)).
+This will use the **content** of the text file as a native **winget --override** parameter when upgrading
 
-## Known issues
-* As reported by [soredake](https://github.com/soredake), Powershell from MsStore is not supported with WAU in system context. See <https://github.com/Romanitho/Winget-AutoUpdate/issues/113>
-
-## Optimization
-Feel free to give us any suggestions or optimizations in code and support us by adding a star :)
 
 ---
 <div align="center">
-
-### WAU - GitHub
-
-[![GitHub release (release name instead of tag name)](https://img.shields.io/github/v/release/Romanitho/Winget-AutoUpdate?display_name=release&include_prereleases&label=Latest%20Release&style=flat-square)](https://github.com/Romanitho/Winget-AutoUpdate/releases/)
 
 </div>
