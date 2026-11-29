@@ -325,8 +325,8 @@ if (Test-Network) {
 					Write-ToLog "Using GitHub API for Mods download"
  
 					# Aus der konfigurierten URL die API-URL ableiten
-					# Eingabe:  https://github.com/user1722/Winget-AutoUpdate/tree/main/Winget-AutoUpdate/mods
-					# Ausgabe:  https://api.github.com/repos/user1722/Winget-AutoUpdate/contents/Winget-AutoUpdate/mods?ref=main
+					# Eingabe:  https://github.com/WFgitBau/Winget-AutoUpdate/tree/main/Winget-AutoUpdate/mods
+					# Ausgabe:  https://api.github.com/repos/WFgitBau/Winget-AutoUpdate/contents/Winget-AutoUpdate/mods?ref=main
 					$ModsPathClean = $WAUConfig.WAU_ModsPath.TrimEnd(" ", "\", "/")
  
 					if ($ModsPathClean -match "github\.com/([^/]+)/([^/]+)/tree/([^/]+)/(.+)") {
