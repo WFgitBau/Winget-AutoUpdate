@@ -267,7 +267,7 @@ function Install-WingetAutoUpdate {
         New-ItemProperty $regPath -Name NoModify -Value 1 -Force | Out-Null
         New-ItemProperty $regPath -Name NoRepair -Value 1 -Force | Out-Null
         New-ItemProperty $regPath -Name Publisher -Value "Romanitho" -Force | Out-Null
-        New-ItemProperty $regPath -Name URLInfoAbout -Value "https://github.com/user1722/Winget-AutoUpdate" -Force | Out-Null
+        New-ItemProperty $regPath -Name URLInfoAbout -Value "https://github.com/WFgitBau/Winget-AutoUpdate" -Force | Out-Null
         New-ItemProperty $regPath -Name WAU_NotificationLevel -Value $NotificationLevel -Force | Out-Null
         New-ItemProperty $regPath -Name WAU_UpdatePrerelease -Value 0 -PropertyType DWord -Force | Out-Null
         New-ItemProperty $regPath -Name WAU_PostUpdateActions -Value 0 -PropertyType DWord -Force | Out-Null
@@ -343,7 +343,7 @@ function Install-WingetAutoUpdate {
 
         #Add 1 to counter file
         try {
-            Invoke-RestMethod -Uri "https://github.com/user1722/Winget-AutoUpdate/releases/download/v$($WAUVersion)/WAU_InstallCounter" | Out-Null
+            Invoke-RestMethod -Uri "https://github.com/WFgitBau/Winget-AutoUpdate/releases/download/v$($WAUVersion)/WAU_InstallCounter" | Out-Null
         }
         catch {
             Write-ToLog "-> Not able to report installation." "Yellow"
@@ -490,7 +490,7 @@ Write-Host "`t        88888P Y88888   d88P   888  888     888" -ForegroundColor 
 Write-Host "`t        8888P   Y8888  d88P    888  888     888" -ForegroundColor Magenta
 Write-Host "`t        888P     Y888 d88P     888   Y8888888P`n" -ForegroundColor Magenta
 Write-Host "`t                Winget-AutoUpdate $WAUVersion`n" -ForegroundColor Cyan
-Write-Host "`t     https://github.com/user1722/Winget-AutoUpdate`n" -ForegroundColor Magenta
+Write-Host "`t     https://github.com/WFgitBau/Winget-AutoUpdate`n" -ForegroundColor Magenta
 Write-Host "`t________________________________________________________`n"
 
 #Define WAU registry key
