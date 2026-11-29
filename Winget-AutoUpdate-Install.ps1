@@ -1,8 +1,8 @@
 <#
 
 Sturcz Anpassung
-Links mit Romanitho austauschen gegen user1722
-//github.com/user1722/
+Links mit Romanitho austauschen gegen WFgitBau
+//github.com/WFgitBau/
 
 .SYNOPSIS
 Configure Winget to daily update installed apps.
@@ -10,7 +10,7 @@ Configure Winget to daily update installed apps.
 .DESCRIPTION
 Install powershell scripts and scheduled task to daily run Winget upgrade and notify connected users.
 Posibility to exclude apps from auto-update
-https://github.com/user1722/Winget-AutoUpdate
+https://github.com/WFgitBau/Winget-AutoUpdate
 
 .PARAMETER Silent
 Install Winget-AutoUpdate and prerequisites silently
